@@ -17,6 +17,7 @@ const signup = () =>
           {isAuthenticated && <h3>Hello {user.name}</h3>}
             {isAuthenticated ? (
               <>
+                <h1>{user.Profile}</h1>
                <p>Logged in {user.email}</p>
               <button className="logout-btn" onClick={(e)=>logout()}>
              Logout
